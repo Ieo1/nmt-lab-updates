@@ -1,0 +1,9 @@
+{
+  "latestVersionCode": 4,
+  "latestVersionName": "1.1.0",
+  "apkUrl": "https://github.com/Ieo1/lnt-lab-updates/releases/download/momentum-sensors-v1.1.0/momentum-sensors-release.apk",
+  "apkSha256": "180c756151fefb97da02610ab18f674ea82b719e1384a21888dc12a0c9676d0d",
+  "packageName": "com.example.sensorsproject",
+  "releaseNotes": "## [1.1.0]( (2026-05-01)\n\n\n### Features\n\n* add standardized versioning and in-app update flow ([](\n* padroniza fluxos de captura e cria meus registros interno ([](\n* **records:** importar backup zip com classificação e fallback ([](\n* **ui:** tornar preparação de backup manual e adicionar fallback da splash ([](\n\n\n### Bug Fixes\n\n* correct gh-pages workflow templating ([](\n* correct release workflow yaml ([](",
+  "mandatory": false
+}
