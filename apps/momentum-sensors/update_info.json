@@ -1,9 +1,9 @@
 {
-  "latestVersionCode": 8,
-  "latestVersionName": "1.2.0",
-  "apkUrl": "https://github.com/Ieo1/lnt-lab-updates/releases/download/momentum-sensors-v1.2.0/momentum-sensors-release.apk",
-  "apkSha256": "125f4e0a4a2daa4b90dd8acab3a955d13300e2df35f198589097e2c2814dd0ab",
+  "latestVersionCode": 10,
+  "latestVersionName": "1.3.0",
+  "apkUrl": "https://github.com/Ieo1/lnt-lab-updates/releases/download/momentum-sensors-v1.3.0/momentum-sensors-release.apk",
+  "apkSha256": "db5eb453823a30265d6b3081507e40a4464e5e73d4bba22947d043e713480b9e",
   "packageName": "com.example.sensorsproject",
-  "releaseNotes": "## [1.2.0]( (2026-05-01)\n\n\n### Features\n\n* add full diagnostics pipeline with export and optional remote upload ([](\n\n\n### Bug Fixes\n\n* harden updater trust chain and zip backup import ([](",
+  "releaseNotes": "## [1.3.0]( (2026-06-30)\n\n\n### Features\n\n* replace task end dialog with finalization screen ([](",
   "mandatory": false
 }
