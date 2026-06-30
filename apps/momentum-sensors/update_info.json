@@ -1,9 +1,9 @@
 {
-  "latestVersionCode": 10,
-  "latestVersionName": "1.3.0",
-  "apkUrl": "https://github.com/Ieo1/lnt-lab-updates/releases/download/momentum-sensors-v1.3.0/momentum-sensors-release.apk",
-  "apkSha256": "db5eb453823a30265d6b3081507e40a4464e5e73d4bba22947d043e713480b9e",
+  "latestVersionCode": 12,
+  "latestVersionName": "1.4.0",
+  "apkUrl": "https://github.com/Ieo1/lnt-lab-updates/releases/download/momentum-sensors-v1.4.0/momentum-sensors-release.apk",
+  "apkSha256": "a06875f92f19712c2fb1554ad977f013c52282ee87eaa0d770ff5549c26c9993",
   "packageName": "com.example.sensorsproject",
-  "releaseNotes": "## [1.3.0]( (2026-06-30)\n\n\n### Features\n\n* replace task end dialog with finalization screen ([](",
+  "releaseNotes": "## [1.4.0]( (2026-06-30)\n\n\n### Features\n\n* show per-file finalization status ([](",
   "mandatory": false
 }
