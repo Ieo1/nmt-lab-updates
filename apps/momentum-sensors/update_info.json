@@ -1,9 +1,9 @@
 {
-  "latestVersionCode": 16,
-  "latestVersionName": "1.4.2",
-  "apkUrl": "https://github.com/Ieo1/lnt-lab-updates/releases/download/momentum-sensors-v1.4.2/momentum-sensors-1.4.2-16.apk",
-  "apkSha256": "1aa8cbb282f68a28dcd5f1f175beb70cfd8eb94aec91d73804019210de0faf4a",
+  "latestVersionCode": 18,
+  "latestVersionName": "1.4.3",
+  "apkUrl": "https://github.com/Ieo1/lnt-lab-updates/releases/download/momentum-sensors-v1.4.3/momentum-sensors-1.4.3-18.apk",
+  "apkSha256": "6478ed58f55872c210af8367da80938cc40692c558dd6567ce1dd20a5827a50f",
   "packageName": "com.example.sensorsproject",
-  "releaseNotes": "## [1.4.2]( (2026-07-01)\n\n\n### Bug Fixes\n\n* corrige finalizacao da camera e selecao padrao inercial ([](",
+  "releaseNotes": "## [1.4.3]( (2026-07-01)\n\n\n### Bug Fixes\n\n* corrige leitura de assinatura do apk no updater ([](",
   "mandatory": false
 }
